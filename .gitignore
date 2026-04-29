@@ -1,0 +1,6 @@
+.env
+*.exe
+*.test
+vendor/
+docs/swagger.json
+docs/swagger.yaml
